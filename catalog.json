@@ -1,0 +1,37 @@
+{
+ "id": "w086",
+ "title": "高野切 第二種",
+ "yomi": "こうやぎれだいにしゅ",
+ "aliases": [],
+ "writer": "伝紀貫之",
+ "writerYomi": "でん きのつらゆき",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "witnesses": [
+  {
+   "name": "高野切 第二種 (原本と臨書)",
+   "kind": "",
+   "holder": "",
+   "source": "tomokagami",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1141978_友鏡.pdf",
+   "images": "",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "高野切",
+   "kind": "",
+   "holder": "",
+   "source": "kana-meiseki",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1144794_%E3%81%8B%E3%81%AA%E5%90%8D%E8%B9%9F%E5%85%A8%E9%9B%86_%E7%AC%AC9(2).pdf",
+   "images": "",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
